@@ -1,17 +1,25 @@
-# nailguard
+# NailGuard
 
-A new Flutter project.
+NailGuard is a calming, anti-stress Flutter application designed to help users relax and potentially break habits like nail-biting by providing engaging digital alternatives.
+
+## Features
+
+The app includes three primary soothing activities:
+
+- **Nefes (Breathing):** Guided breathing exercises to help reduce stress and ground the user.
+- **Balonlar (Bubbles):** A relaxing, interactive bubble-popping interface to keep hands busy.
+- **Kazı-Kazan (Scratch & Reveal):** A digital scratch card that reveals positive affirmations and motivational messages.
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+This project is built using Flutter. To run the app locally:
 
-A few resources to get you started if this is your first Flutter project:
+1. Ensure you have [Flutter](https://flutter.dev/docs/get-started/install) installed.
+2. Clone this repository.
+3. Run `flutter pub get` to install dependencies.
+4. Run `flutter run` on an emulator or physical device.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Technologies Used
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- **Flutter / Dart:** Core framework and language.
+- **Haptic Feedback:** Used extensively to provide varied, satisfying physical feedback for activities like bubble popping and scratching.
